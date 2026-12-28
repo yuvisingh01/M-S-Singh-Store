@@ -43,10 +43,8 @@ Map previews use OpenStreetMap with its visible attribution. Google Maps is the 
 
 ## Deployment
 
-GitHub Actions builds and deploys the site to GitHub Pages whenever changes are pushed to `main`.
-In the repository settings, set **Pages → Build and deployment → Source** to **GitHub Actions** if it is not already selected.
-If Pages is enabled after a failed first deploy, open **Actions → Deploy to GitHub Pages → Run workflow**, select `main`, and start it again.
+The live site is hosted on Cloudflare Pages at `https://m-s-singh-store.pages.dev/`.
 
-The site URL is `https://yuvisingh01.github.io/M-S-Singh-Store/`.
+To publish an update, run `npm run build`, then `npx wrangler pages deploy dist --project-name=m-s-singh-store`. Sign in with `npx wrangler login` if needed.
 
 No backend, database, API key, serverless function, paid service, or paid form processor is included.

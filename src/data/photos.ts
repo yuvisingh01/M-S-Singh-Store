@@ -1,0 +1,42 @@
+export const storePhotos = [
+  {
+    src: '/images/store-photo-01.jpg',
+    alt: 'Wholesale grocery shelves and bulk sacks inside M/S Singh Store',
+    caption: 'Bulk staples and store shelves',
+    width: 203,
+    height: 114,
+    mapsUrl: 'https://www.google.com/maps/place/M%2Fs+Singh+Store/@27.9277361,96.1628661,3a,75y,90t/data=!3m8!1e2!3m6!1sCIHM0ogKEICAgID8qryBPw!2e10!3e12!6shttps:%2F%2Flh3.googleusercontent.com%2Fgps-cs-s%2FALf8eb69wuLpoK7M-uZViHkEcc7N0hNBn_hvV-xQ5LzSjTJrWlyteWlp_-uVdAL62vL13HK5J39p_Z3kMZKn6S8w2E49f1cmgtFonhycpWUWgwW5HFLfI0ysHLMrXzEgGPKPttPqvkU%3Dw203-h114-k-no!7i1920!8i1080!4m7!3m6!1s0x373e642d5fbc7bdd:0x3846afe81f63da7f!8m2!3d27.9277138!4d96.1629228!10e5!16s%2Fg%2F11c2nsvgsf',
+  },
+  {
+    src: '/images/store-photo-02.jpg',
+    alt: 'Shelves of groceries and packaged goods at M/S Singh Store',
+    caption: 'Packaged goods and beverages',
+    width: 203,
+    height: 152,
+    mapsUrl: 'https://www.google.com/maps/place/M%2Fs+Singh+Store/@27.9277361,96.1628661,3a,75y,90t/data=!3m8!1e2!3m6!1sCIHM0ogKEICAgID2zJ7oxQE!2e10!3e12!6shttps:%2F%2Flh3.googleusercontent.com%2Fgps-cs-s%2FALf8eb5vWAT1uXJcwnuFcmI6WWmmoxtOVg_3nMsAXs3ljePiPoO9b79sZijp7t4UqqsPAYZegxCNfAY0DjJ_Nd06zLgn_IYIn63INcshsp-zSTd4kj5WwOIng2gGs9u8yPj5JYY8r5Tszw%3Dw203-h152-k-no!7i4000!8i3000!4m7!3m6!1s0x373e642d5fbc7bdd:0x3846afe81f63da7f!8m2!3d27.9277138!4d96.1629228!10e5!16s%2Fg%2F11c2nsvgsf',
+  },
+  {
+    src: '/images/store-photo-03.jpg',
+    alt: 'Grocery packets and sacks arranged on shop shelves',
+    caption: 'Everyday shop stock',
+    width: 203,
+    height: 270,
+    mapsUrl: 'https://www.google.com/maps/place/M%2Fs+Singh+Store/@27.9277361,96.1628661,3a,75y,90t/data=!3m8!1e2!3m6!1sCIHM0ogKEICAgIDuwu6IaA!2e10!3e12!6shttps:%2F%2Flh3.googleusercontent.com%2Fgps-cs-s%2FALf8eb4ObYSp4t2MhGY8SKqsnqph8UmKdeGFKGcyDLHqfY6Hmw_Ag97sCMe26b7dDCzbWnCZ1bzXQ34oSsF55iDMtgj0DtfBcu6ODDkkZKIS1ZE3vX_xjJpwS9ZHlMqLC6OGVeA2KRU%3Dw203-h270-k-no!7i3456!8i4608!4m7!3m6!1s0x373e642d5fbc7bdd:0x3846afe81f63da7f!8m2!3d27.9277138!4d96.1629228!10e5!16s%2Fg%2F11c2nsvgsf',
+  },
+  {
+    src: '/images/store-photo-04.jpg',
+    alt: 'Packaged snack product displayed at M/S Singh Store',
+    caption: 'Packaged snacks',
+    width: 203,
+    height: 270,
+    mapsUrl: 'https://www.google.com/maps/place/M%2Fs+Singh+Store/@27.9277361,96.1628661,3a,75y,90t/data=!3m8!1e2!3m6!1sCIABIhCiT1Ysc41-uXPTua562F1B!2e10!3e12!6shttps:%2F%2Flh3.googleusercontent.com%2Fgps-cs-s%2FALf8eb7pz5KZUldHktVVMUTNabX1c2wNHAIrbIxK9ieo9PJImrBi6PcriohZ6N7dM6VBgWbP6sj-QOnlmcj96i7JaaYeHLOEyowHIA7RZEHnYOTLDweO3Z0JJVw7ugOX651y3AEWchlFgMqqbh1e%3Dw203-h270-k-no!7i3060!8i4080!4m7!3m6!1s0x373e642d5fbc7bdd:0x3846afe81f63da7f!8m2!3d27.9277138!4d96.1629228!10e5!16s%2Fg%2F11c2nsvgsf',
+  },
+  {
+    src: '/images/store-photo-05.jpg',
+    alt: 'Grocery stock and bulk sacks at the store counter',
+    caption: 'Store counter and stock',
+    width: 203,
+    height: 270,
+    mapsUrl: 'https://www.google.com/maps/place/M%2Fs+Singh+Store/@27.9277361,96.1628661,3a,75y,90t/data=!3m8!1e2!3m6!1sCIHM0ogKEICAgIC4sN2WwwE!2e10!3e12!6shttps:%2F%2Flh3.googleusercontent.com%2Fgps-cs-s%2FALf8eb6Rk47QWW-aGNu7PERQsIQg9l7wAXQycggyetAeNRqtBcuPbl8V2STaPmf6ieA0LXmlckijWJzFe23HPLYRjIL4k0n0OwPdwpEi3AIZinuMlx8oMAn1rI8uuwhW7VTQYjY00Tow%3Dw203-h270-k-no!7i1944!8i2592!4m7!3m6!1s0x373e642d5fbc7bdd:0x3846afe81f63da7f!8m2!3d27.9277138!4d96.1629228!10e5!16s%2Fg%2F11c2nsvgsf',
+  },
+]

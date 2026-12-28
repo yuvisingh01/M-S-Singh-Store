@@ -1,0 +1,25 @@
+export const business = {
+  name: 'M/S Singh Store',
+  category: 'Wholesale Grocer',
+  tagline: 'Shop all your needs',
+  description: 'A wholesale grocery store in Tezu, Arunachal Pradesh.',
+  address: 'Tezu, Arunachal Pradesh 792001',
+  phone: '+916009561121',
+  whatsapp: '916009561121',
+  email: '',
+  google: {
+    mapsUrl: 'https://maps.app.goo.gl/WwmGCkSaK7vW2haf7',
+    directionsUrl: 'https://maps.app.goo.gl/WwmGCkSaK7vW2haf7',
+    reviewUrl: 'https://maps.app.goo.gl/WwmGCkSaK7vW2haf7',
+    placeId: '0x373e642d5fbc7bdd:0x3846afe81f63da7f',
+    rating: 4.4,
+    reviewCount: 10,
+    photoCount: 28,
+    plusCode: 'W5H7+35 Tezu, Arunachal Pradesh',
+  },
+  social: {
+    instagram: '',
+    facebook: '',
+    youtube: '',
+  },
+}

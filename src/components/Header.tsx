@@ -15,7 +15,7 @@ export function Header() {
   return (
     <header className="site-header">
       <a className="brand" href="#home" aria-label={`${business.name} home`}>
-        <img className="brand-logo" src="/logo.svg" alt="" />
+        <img className="brand-logo" src={`${import.meta.env.BASE_URL}logo.svg`} alt="" />
         <span className="brand-copy">
           <strong>{business.name}</strong>
           <small>{business.category}</small>

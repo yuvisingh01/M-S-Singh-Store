@@ -5,7 +5,7 @@ export function SiteFooter() {
   return (
     <footer className="site-footer">
       <a className="footer-name" href="#home">
-        <img className="brand-logo" src="/logo.svg" alt="" />
+        <img className="brand-logo" src={`${import.meta.env.BASE_URL}logo.svg`} alt="" />
         {business.name}
       </a>
       <span>Wholesale grocer · Tezu</span>

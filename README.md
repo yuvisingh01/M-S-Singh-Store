@@ -43,12 +43,9 @@ Map previews use OpenStreetMap with its visible attribution. Google Maps is the 
 
 ## Deployment
 
-The project can be deployed as a static site on GitHub Pages, Cloudflare Pages, or Netlify.
+GitHub Actions builds and deploys the site to GitHub Pages whenever changes are pushed to `main`.
+In the repository settings, set **Pages → Build and deployment → Source** to **GitHub Actions** if it is not already selected.
 
-Before deployment:
-
-1. Replace `https://example.com/` in `public/sitemap.xml` with the final public URL.
-2. Add the canonical URL to `index.html` if needed.
-3. Confirm manually maintained hours, rating, and review excerpts against the listing.
+The site URL is `https://yuvisingh01.github.io/M-S-Singh-Store/`.
 
 No backend, database, API key, serverless function, paid service, or paid form processor is included.

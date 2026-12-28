@@ -45,6 +45,7 @@ Map previews use OpenStreetMap with its visible attribution. Google Maps is the 
 
 GitHub Actions builds and deploys the site to GitHub Pages whenever changes are pushed to `main`.
 In the repository settings, set **Pages → Build and deployment → Source** to **GitHub Actions** if it is not already selected.
+If the first deploy ran before enabling Pages, rerun that workflow from the Actions tab.
 
 The site URL is `https://yuvisingh01.github.io/M-S-Singh-Store/`.
 
